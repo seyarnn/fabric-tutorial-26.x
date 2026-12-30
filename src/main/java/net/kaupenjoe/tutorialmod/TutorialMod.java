@@ -1,7 +1,7 @@
 package net.kaupenjoe.tutorialmod;
 
 import net.fabricmc.api.ModInitializer;
-
+import net.kaupenjoe.tutorialmod.item.ModItems;
 import net.minecraft.resources.Identifier;
 
 import org.slf4j.Logger;
@@ -13,5 +13,6 @@ public class TutorialMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		ModItems.registerModItems(); // adds ModItems
 	}
 }
