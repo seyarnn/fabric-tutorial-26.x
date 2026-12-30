@@ -1,6 +1,7 @@
 package net.kaupenjoe.tutorialmod;
 
 import net.fabricmc.api.ModInitializer;
+import net.kaupenjoe.tutorialmod.creativemodetab.ModCreativeModeTabs;
 import net.kaupenjoe.tutorialmod.item.ModItems;
 import net.minecraft.resources.Identifier;
 
@@ -13,6 +14,7 @@ public class TutorialMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		ModCreativeModeTabs.registerModCreativeModeTabs(); // adds custom creative mode tabs
 		ModItems.registerModItems(); // adds ModItems
 	}
 }

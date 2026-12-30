@@ -14,7 +14,8 @@ import java.util.function.Function;
 
 public class ModItems {
     public static final Item FLUORITE = registerItem("fluorite", Item::new); // register fluorite
-    public static final Item  RAW_FLUORITE = registerItem("raw_fluorite", Item::new);
+    public static final Item RAW_FLUORITE = registerItem("raw_fluorite", Item::new);
+    public static final Item YOSI = registerItem("yosi", Item::new);
 
 
 
@@ -30,7 +31,9 @@ public class ModItems {
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(output -> {
             output.accept(FLUORITE); // adds custom item to ingredients tab in creative mode
             output.accept(RAW_FLUORITE);
+            output.accept(YOSI);
         });
+
     }
 
 }
